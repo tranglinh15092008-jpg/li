@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu lớp 12A1</title>
+
+    <!-- Font + Icon -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root{
+            --main:#4f46e5;
+            --pink:#ec4899;
+            --bg:#f5f7ff;
+            --dark:#1f2937;
+        }
+
+        body{
+            margin:0;
+            font-family:'Roboto',sans-serif;
+            background:linear-gradient(135deg,#eef2ff,#fdf2f8);
+            color:var(--dark);
+        }
+
+        /* ===== HEADER ===== */
+        header{
+            background:linear-gradient(120deg,var(--main),var(--pink));
+            color:white;
+            padding:70px 20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-family:'Poppins',sans-serif;
+            font-size:3.5em;
+            margin:0;
+        }
+
+        header p{
+            font-size:1.2em;
+            margin-top:15px;
+            letter-spacing:1px;
+        }
+
+        /* ===== CONTENT ===== */
+        .container{
+            max-width:1100px;
+            margin:auto;
+            padding:60px 20px 30px;
+        }
+
+        .intro-box{
+            background:white;
+            border-radius:20px;
+            padding:40px;
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            box-shadow:0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .intro-box img{
+            width:100%;
+            border-radius:15px;
+            object-fit:cover;
+        }
+
+        .intro-text h2{
+            color:var(--main);
+            font-family:'Poppins',sans-serif;
+            margin-top:0;
+        }
+
+        .intro-text p{
+            font-size:1.05em;
+            line-height:1.8;
+        }
+
+        /* ===== NAVIGATION ===== */
+        .nav{
+            text-align:center;
+            margin:60px 0;
+        }
+
+        .nav a{
+            text-decoration:none;
+            padding:15px 38px;
+            margin:10px 15px;
+            display:inline-block;
+            border-radius:50px;
+            color:white;
+            font-weight:600;
+            background:linear-gradient(45deg,var(--main),var(--pink));
+            transition:0.3s;
+        }
+
+        .nav a:hover{
+            transform:translateY(-5px) scale(1.05);
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        /* ===== CONTACT ===== */
+        .contact{
+            background:linear-gradient(135deg,#e0e7ff,#fce7f3);
+            padding:80px 20px;
+        }
+
+        .contact-card{
+            max-width:720px;
+            margin:auto;
+            background:white;
+            border-radius:28px;
+            padding:50px;
+            text-align:center;
+            box-shadow:0 25px 60px rgba(0,0,0,0.25);
+        }
+
+        .contact-card h2{
+            font-family:'Poppins',sans-serif;
+            color:var(--main);
+            margin-top:0;
+        }
+
+        .avatar{
+            width:120px;
+            height:120px;
+            border-radius:50%;
+            background:linear-gradient(135deg,var(--main),var(--pink));
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            font-size:3em;
+            margin:25px auto;
+        }
+
+        .contact-name{
+            font-weight:600;
+            font-size:1.1em;
+            margin-bottom:25px;
+        }
+
+        .contact-item{
+            margin:18px 0;
+            font-size:1.05em;
+        }
+
+        .contact-item i{
+            color:var(--pink);
+            margin-right:10px;
+            font-size:1.2em;
+        }
+
+        .contact-item a{
+            text-decoration:none;
+            color:var(--dark);
+            font-weight:500;
+        }
+
+        .contact-item a:hover{
+            color:var(--main);
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#e5e7eb;
+            background:#0f172a;
+            font-size:0.9em;
+        }
+
+        @media(max-width:900px){
+            .intro-box{
+                grid-template-columns:1fr;
+            }
+
+            header h1{
+                font-size:2.6em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>LỚP 12A1</h1>
+    <p>ĐOÀN KẾT – TỰ TIN – TỎA SÁNG</p>
+</header>
+
+<div class="container">
+    <div class="intro-box">
+        <img src="ảnh lớp.jpg" alt="Ảnh lớp 12A1">
+
+        <div class="intro-text">
+            <h2>Giới thiệu tập thể</h2>
+            <p>
+                Lớp 12A1 là một tập thể trẻ trung, năng động và luôn tràn đầy nhiệt huyết.
+                Không chỉ nỗ lực trong học tập, tập thể lớp còn tích cực tham gia các hoạt
+                động phong trào của nhà trường.
+            </p>
+            <p>
+                Với phương châm <strong>“Đoàn kết – Tự tin – Tỏa sáng”</strong>,
+                12A1 luôn đồng hành cùng nhau để tạo nên một thanh xuân thật đáng nhớ.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ===== NAVIGATION (ĐÚNG VỊ TRÍ) ===== -->
+<div class="nav">
+    <a href="Trang hoạt động lớp 1.html">Hoạt động lớp</a>
+    <a href="Trang thành viên lớp 1.html">Thành viên lớp</a>
+</div>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact">
+    <div class="contact-card">
+        <h2>Thông tin liên hệ</h2>
+
+        <div class="avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div class="contact-name">Pé Linh</div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:tranglinh15092008@gmail.com">
+                tranglinh15092008@gmail.com
+            </a>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-brands fa-facebook"></i>
+            <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">
+                Facebook: Pé Linh
+            </a>
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-brands fa-tiktok"></i>
+            <a href="https://www.tiktok.com/@user4k5jo5j89q" target="_blank">
+                TikTok: pé linh
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 | Website giới thiệu lớp 12A1 – Thiết kế bởi Pé Linh
+</footer>
+
+</body>
+</html>

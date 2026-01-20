@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Sách Thành Viên Lớp 12A1</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root{
+            --purple:#6d5dfc;
+            --pink:#ec4899;
+            --dark:#1f2937;
+            --bg-light:#f5f7ff;
+        }
+
+        body{
+            margin:0;
+            font-family:'Roboto',sans-serif;
+            background:linear-gradient(135deg,#eef2ff,#fdf2f8);
+            color:var(--dark);
+        }
+
+        h1{
+            text-align:center;
+            font-family:'Poppins',sans-serif;
+            font-size:3em;
+            margin:50px 0 20px;
+            background:linear-gradient(90deg,var(--purple),var(--pink));
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+        }
+
+        /* ===== DANH SÁCH THÀNH VIÊN (GIỮ NGUYÊN) ===== */
+        .member-grid{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:25px;
+            max-width:1200px;
+            margin:auto;
+            padding:20px;
+        }
+
+        .member-card{
+            width:280px;
+            background:white;
+            border-radius:20px;
+            padding:25px 20px;
+            text-align:center;
+            box-shadow:0 12px 30px rgba(0,0,0,0.15);
+            transition:0.3s;
+        }
+
+        .member-card:hover{
+            transform:translateY(-8px);
+        }
+
+        .member-card img{
+            width:130px;
+            height:130px;
+            border-radius:50%;
+            object-fit:cover;
+            border:5px solid var(--purple);
+        }
+
+        .member-card h2{
+            font-size:1.2em;
+            margin:12px 0 6px;
+            color:var(--purple);
+        }
+
+        .member-card h3{
+            font-size:0.95em;
+            font-style:italic;
+            font-weight:400;
+            color:#555;
+            margin:0;
+        }
+
+        /* ===== THANH ĐIỀU HƯỚNG (GIỐNG HÌNH TRÊN) ===== */
+        .navigation{
+            text-align:center;
+            margin:70px 0;
+        }
+
+        .navigation a{
+            display:inline-block;
+            padding:15px 38px;
+            margin:0 15px;
+            border-radius:50px;
+            text-decoration:none;
+            font-family:'Poppins',sans-serif;
+            font-weight:600;
+            color:white;
+            background:linear-gradient(45deg,var(--purple),var(--pink));
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .navigation a:hover{
+            transform:translateY(-5px) scale(1.05);
+        }
+
+        /* ===== LIÊN HỆ (ĐỒNG BỘ TRANG GIỚI THIỆU) ===== */
+        .contact-section{
+            background:linear-gradient(135deg,#eef2ff,#fdf2f8);
+            padding:80px 20px;
+        }
+
+        .contact-box{
+            max-width:720px;
+            margin:auto;
+            background:white;
+            padding:45px;
+            border-radius:30px;
+            box-shadow:0 25px 60px rgba(0,0,0,0.25);
+            text-align:center;
+        }
+
+        .contact-box h2{
+            font-family:'Poppins',sans-serif;
+            font-size:1.9em;
+            margin-top:0;
+            background:linear-gradient(90deg,var(--purple),var(--pink));
+            -webkit-background-clip:text;
+            -webkit-text-fill-color:transparent;
+        }
+
+        .contact-avatar{
+            width:120px;
+            height:120px;
+            margin:25px auto;
+            border-radius:50%;
+            background:linear-gradient(135deg,var(--purple),var(--pink));
+            color:white;
+            font-size:3em;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+        .contact-name{
+            font-size:1.2em;
+            font-weight:700;
+            margin-bottom:30px;
+        }
+
+        .contact-item{
+            margin:18px 0;
+            font-size:1.05em;
+        }
+
+        .contact-item a{
+            color:var(--dark);
+            text-decoration:none;
+            font-weight:600;
+        }
+
+        .contact-item a:hover{
+            color:var(--purple);
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>DANH SÁCH THÀNH VIÊN LỚP 12A1</h1>
+
+<div class="member-grid">
+    <div class="member-card">
+        <img src="Hạ Vy.jpg">
+        <h2>Bùi Đặng Hạ Vy</h2>
+        <h3>Lớp trưởng – Bí thư chi đoàn</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Trang Linh.jpg">
+        <h2>Đinh Ngọc Trang Linh</h2>
+        <h3>Lớp phó học tập</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Ánh Trúc.jpg">
+        <h2>Ứng Thị Ánh Trúc</h2>
+        <h3>Phó bí thư chi đoàn</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Ngọc Trâm.jpg">
+        <h2>Đỗ Thị Ngọc Trâm</h2>
+        <h3>Ủy viên chi đoàn</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Thế Duy.jpg">
+        <h2>Bùi Thế Duy</h2>
+        <h3>Tổ trưởng tổ 2</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Trí Dũng.jpg">
+        <h2>Trần Trí Dũng</h2>
+        <h3>Tổ trưởng tổ 3</h3>
+    </div>
+
+    <div class="member-card">
+        <img src="Như Phúc.jpg">
+        <h2>Trần Thị Như Phúc</h2>
+        <h3>Tổ trưởng tổ 4</h3>
+    </div>
+</div>
+
+<!-- THANH ĐIỀU HƯỚNG -->
+<div class="navigation">
+    <a href="index.html">Trang Giới Thiệu Lớp</a>
+    <a href="Trang hoạt động lớp 1.html">Trang Hoạt Động Lớp</a>
+</div>
+
+<!-- LIÊN HỆ -->
+<div class="contact-section">
+    <div class="contact-box">
+        <h2>Thông tin liên hệ</h2>
+
+        <div class="contact-avatar">👤</div>
+        <div class="contact-name">Pé Linh</div>
+
+        <div class="contact-item">
+            📧 <a href="mailto:tranglinh15092008@gmail.com">tranglinh15092008@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+            📘 <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">Facebook: Pé Linh</a>
+        </div>
+
+        <div class="contact-item">
+            🎵 <a href="https://www.tiktok.com/@user4k5jo5j89q" target="_blank">TikTok: pé linh</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

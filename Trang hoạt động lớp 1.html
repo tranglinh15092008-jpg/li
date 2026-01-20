@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Hoạt Động Lớp</title>
+
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6a5af9;      /* xanh tím học đường */
+            --secondary-color: #ec4899;    /* hồng */
+            --gradient-main: linear-gradient(135deg, #6a5af9, #8b7bff, #ec4899);
+            --background-light: #eef2ff;
+            --text-dark: #1f2937;
+            --text-light: #ffffff;
+            --font-heading: 'Poppins', sans-serif;
+            --font-body: 'Roboto', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #eef2ff, #fce7f3);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            text-align: center;
+            font-size: 3.2em;
+            margin: 50px 0 30px;
+            color: var(--primary-color);
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 900px;
+            border-radius: 18px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        img, video {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+
+        /* ===== THANH ĐIỀU HƯỚNG ===== */
+        .navigation {
+            text-align: center;
+            margin: 70px 0 40px;
+        }
+
+        .navigation a {
+            display: inline-block;
+            padding: 15px 40px;
+            margin: 12px;
+            border-radius: 999px;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+            background: var(--gradient-main);
+            box-shadow: 0 12px 30px rgba(106, 90, 249, 0.4);
+            transition: 0.35s;
+        }
+
+        .navigation a:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 40px rgba(106, 90, 249, 0.55);
+        }
+
+        /* ===== THÔNG TIN LIÊN HỆ ===== */
+        .contact{
+            background:linear-gradient(135deg,#e0e7ff,#fce7f3);
+            padding:80px 20px;
+        }
+
+        .contact-card{
+            max-width:720px;
+            margin:auto;
+            background:white;
+            border-radius:28px;
+            padding:50px;
+            text-align:center;
+            box-shadow:0 25px 60px rgba(0,0,0,0.25);
+        }
+
+        .contact-card h2{
+            font-family:'Poppins',sans-serif;
+            color:var(--main);
+            margin-top:0;
+        }
+
+        .avatar{
+            width:120px;
+            height:120px;
+            border-radius:50%;
+            background:linear-gradient(135deg,var(--main),var(--pink));
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            color:white;
+            font-size:3em;
+            margin:25px auto;
+        }
+
+        .contact-name{
+            font-weight:600;
+            font-size:1.1em;
+            margin-bottom:25px;
+        }
+
+        .contact-item{
+            margin:18px 0;
+            font-size:1.05em;
+        }
+
+        .contact-item i{
+            color:var(--pink);
+            margin-right:10px;
+            font-size:1.2em;
+        }
+
+        .contact-item a{
+            text-decoration:none;
+            color:var(--dark);
+            font-weight:500;
+        }
+
+        .contact-item a:hover{
+            color:var(--main);
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#e5e7eb;
+            background:#0f172a;
+            font-size:0.9em;
+        }
+
+        @media(max-width:900px){
+            .intro-box{
+                grid-template-columns:1fr;
+            }
+
+            header h1{
+                font-size:2.6em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>HOẠT ĐỘNG LỚP 12A1</h1>
+
+<div class="box">
+    <h2>HOẠT ĐỘNG 20/10 – NGÀY PHỤ NỮ VIỆT NAM</h2>
+    <p>Ngày 20/10 các bạn nam lớp 12A1 đã trao những món quà yêu thương đến cô giáo và các bạn nữ trong lớp.</p>
+    <img src="20 tháng 10 hình1.jpg">
+    <img src="20 tháng 10 hình 2.jpg">
+    <img src="20 tháng 10 hình 3.jpg">
+</div>
+
+<div class="box">
+    <h2>HOẠT ĐỘNG 20/11 – TRI ÂN THẦY CÔ</h2>
+    <p>Ngày 20/11, các bạn lớp 12A1 đã cùng nhau góp sức chuẩn bị những món quà nhỏ ý nghĩa.</p>
+    <img src="20 tháng 11.jpg">
+    <video src="20 tháng 11.mp4" controls></video>
+</div>
+
+<div class="box">
+    <h2>HOẠT ĐỘNG HKPĐ – VÒNG TRƯỜNG</h2>
+    <p>Học sinh lớp 12A1 tham gia HKPĐ với tinh thần đoàn kết, vui tươi và quyết tâm.</p>
+    <img src="HKPĐ 1.jpg">
+    <img src="HKPĐ 2.jpg">
+    <img src="HKPĐ.jpg">
+</div>
+
+<!-- THANH ĐIỀU HƯỚNG -->
+<div class="navigation">
+    <a href="Trang thành viên lớp 1.html">Trang Thành Viên</a>
+    <a href="index.html">Trang Giới Thiệu</a>
+</div>
+
+<!-- LIÊN HỆ -->
+<section class="contact-section">
+    <div class="contact-card">
+        <h2>Thông tin liên hệ</h2>
+
+        <div class="contact-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div class="contact-name">Pé Linh</div>
+
+        <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:tranglinh15092008@gmail.com">
+            tranglinh15092008@gmail.com
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-brands fa-facebook"></i>
+            <a href="https://www.facebook.com/share/1CmB1QgNnP/?mibextid=wwXIfr" target="_blank">
+            Facebook: Pé Linh
+        </div>
+
+        <div class="contact-item">
+            <i class="fa-brands fa-tiktok"></i>
+            <a href="https://www.tiktok.com/@user4k5jo5j89q" target="_blank">
+            TikTok: pé linh
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 | Website giới thiệu lớp 12A1 – Thiết kế bởi Pé Linh
+</footer>
+
+</body>
+</html>
